@@ -1,0 +1,6 @@
+perguntas_formulario.md
+__pycache__/
+
+# app Android: chave de assinatura (guarde uma cópia fora do repositório!) e arquivos de compilação
+app/controle_remoto/assinatura.jks
+app/controle_remoto/build/
